@@ -2,7 +2,7 @@
 
 As a historian of the unique artistic tradition of combat, I have studied the philosophy and expression of warfare as a form of creative art as it is prized by the [[Occupation Forces]]. During the occupation of Earth, the alien forces brought with them a culture that placed great value on artistic expression through military engagement.
 
-Among the alien occupation forces, there was one individual who stood out above all others in the field of combat art: [[Xanag-Rian]]. Their name was held in awe by the aliens, and their ability to produce responsive militarist art was lauded and often used as inspiration by other generals. Xanag-Rian was a creative genius on the level of Michaelangelo or Leonardo Da Vinci, and their work had a profound impact on the culture and philosophy of the occupiers.
+Among the alien occupation forces, there was one individual who stood out above all others in the field of combat art: [[Xanag-Rian]]. Their name was held in awe by the aliens, and their ability to produce responsive militaristic art was lauded and often used as inspiration by other generals. Xanag-Rian was a creative genius on the level of Michaelangelo or Leonardo Da Vinci, and their work had a profound impact on the culture and philosophy of the occupiers.
 
 For Xanag-Rian and their followers, combat was not only a means of achieving military objectives, but a form of artistic expression that required active engagement and opposition. They believed that "art only has value if it is opposed." By viewing combat as a creative process, they were able to find beauty and meaning in the struggle for dominance.
 
