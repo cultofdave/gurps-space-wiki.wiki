@@ -1,6 +1,6 @@
 "Art only has value if it is opposed" - An insight into the Creative Expression of Art through Military Engagement - By [[Cillit Domesgent]]
 
-As a historian of the unique artistic tradition of combat, I have studied the philosophy and expression of warfare as a form of creative art. During the occupation of Earth, the alien forces brought with them a culture that placed great value on artistic expression through military engagement.
+As a historian of the unique artistic tradition of combat, I have studied the philosophy and expression of warfare as a form of creative art as it is prized by the [[Occupation Forces]]. During the occupation of Earth, the alien forces brought with them a culture that placed great value on artistic expression through military engagement.
 
 Among the alien occupation forces, there was one individual who stood out above all others in the field of combat art: [[Xanag-Rian]]. Their name was held in awe by the aliens, and their ability to produce responsive militarist art was lauded and often used as inspiration by other generals. Xanag-Rian was a creative genius on the level of Michaelangelo or Leonardo Da Vinci, and their work had a profound impact on the culture and philosophy of the occupiers.
 
