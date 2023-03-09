@@ -1,0 +1,13 @@
+"Art only has value if it is opposed" - An insight into the Creative Expression of Art through Military Engagement - By Cillit Domesgent
+
+As a historian of the unique artistic tradition of combat, I have studied the philosophy and expression of warfare as a form of creative art. During the occupation of Earth, the alien forces brought with them a culture that placed great value on artistic expression through military engagement.
+
+Among the alien races, there was one individual who stood out above all others in the field of combat art: Xanag-Rian. Their name was held in awe by the aliens, and their ability to produce responsive militarist art was lauded and often used as inspiration by other generals. Xanag-Rian was a creative genius on the level of Michaelangelo or Leonardo Da Vinci, and their work had a profound impact on the culture and philosophy of the occupiers.
+
+For Xanag-Rian and their followers, combat was not only a means of achieving military objectives, but a form of artistic expression that required active engagement and opposition. They believed that "art only has value if it is opposed." By viewing combat as a creative process, they were able to find beauty and meaning in the struggle for dominance.
+
+The resistance movement that emerged during this dark time learned the patterns associated with the less creative alien generals. By analyzing and understanding these patterns, the resistance was able to better predict the tactics and plan around them. It was not a matter of copying the art styles of the aliens, but rather learning their methods in order to oppose them more effectively.
+
+It is clear that the artistic expression of combat played a significant role in shaping the history of the occupation and the resistance movement that emerged to oppose it. Further research is needed to fully comprehend the motivations and actions of the occupiers, including their choice to target Earth. I speculate that their decision may have been influenced by the unique qualities of the human population as a canvas for Xanag-Rian's art.
+
+As a historian of the unique artistic tradition of combat, I remain committed to delving deeper into this relationship and uncovering new insights into the history of our galaxy. Only by understanding the art of our oppressors and the role that art plays in shaping our world can we fully appreciate the value and importance of our own artistic expression.
