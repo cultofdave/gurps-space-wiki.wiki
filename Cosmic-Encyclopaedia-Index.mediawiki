@@ -10,7 +10,7 @@ A
 
 [[Art only has value if it is opposed]]
 
-[[Analytical Zoological and Botanical Transference Research Station]]
+[[Analytical Zoological and Botanical Transference Research Station (AZBTRS)|Analytical Zoological and Botanical Transference Research Station]]
 
 B
 
@@ -18,25 +18,35 @@ B
 
 [[Battle of Tethys]]
 
+[[Bengalure Massacre]]
+
 C
 
 [[Cillit Domesgent]]
+
+[[Council of World Leaders]]
 
 D
 
 E
 
-[[Extra Solar War]]
+[[Echo-Magnetic Railguns]]
 
 [[The Europa Codex|Europa Codex]]
 
 [[Erconomica]]
 
+[[Extra Solar War]]
+
 F
+
+[[Fabricated Pulse Emitters]]
 
 G
 
 H
+
+[[The Hive Mind|Hive Mind]]
 
 I
 
@@ -71,6 +81,8 @@ S
 [[Simultaneous Quartet Battle]]
 
 [[Snakehead Procedure]]
+
+[[Stealth Technology]]
 
 T
 
