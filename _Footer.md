@@ -1,0 +1,1 @@
+1 It was actually the Arcadian Jupiter Defense Platform, specifically and not the other stations that make up the Array, that detected it but that's hardly important.
