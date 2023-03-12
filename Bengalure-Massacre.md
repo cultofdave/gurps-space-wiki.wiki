@@ -3,3 +3,6 @@ The Bengalure Massacre of 2435 was one of the most gruesome moments in [[Earthâ€
 Although many cities had already been attacked by the alien [[Occupation Forces]], the attack on the metropole-city of Bengalure changed everything. Descriptions of the mention that it came suddenly: One moment the sky was blue, the other it was filled with multiple ships of gargantuan magnitude. The defensive forces of the city were targeted first and taken out in complete surprise, leaving the rest of the city vulnerable and defenceless. Over the course of the day, the ships of the [[Occupation Forces]] rained heavy fire down onto the city, obliterating buildings and civilians alike. Without any possible aid from outside the city, the city and its population had practically been erased from existence before dusk, leaving precious few survivors. 
 
 This attack, this massacre, had left the world scarred and scared. Morale was low, and when an offer to surrender came to the [[Council of World Leaders]] on Earth, they were forced to yield, and thus officially starting the [[The Occupation]]. 
+
+
+-Dr. Ferry Harrison Beaver, Chief Polemologist of the Psicon Datagrid
