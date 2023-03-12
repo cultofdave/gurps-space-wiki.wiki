@@ -1,5 +1,4 @@
 
-***
 “Baylark Blazing By” an incospicious line in the song “Crazy Orbits” by The Lamplighters. The song was nominated for and won an EWA (Earworm Award) taking most annoying song ever, beating out the runners up “Cotton Eyed Joe” by the Rednecks and “The Witchdoctor” by David Saville. This one song is somewhat vilified for the wrong reason, I'm sure many of you are cursing me just for mentioning it and now have it stuck going through your head. But its incessant “catchiness” is not it's greatest crime. Crazy Orbits has had a deeply devastating effect on Terran education that needs to be addressed and corrected.
 
 Today in schools they teach that Baylarks comet introduced us to our first non hostile extraterrestrials. 
@@ -15,5 +14,7 @@ I was fortunate to spend 11 days with Bael in which I learned much about the Alo
 Before Bael left I was able to collect a DNA sample from him. I of course added it to the Arcadian [[Gene Archive]] in case the Alok-Okoko return to our system, it would make it much easier to detect them.
 
 - Dr Robert Finch, Chief Mentarch of the Arcadian Matrix
+
+***
 
 1 It was actually the Arcadian Jupiter Defense Platform, specifically and not the other stations that make up the Array, that detected it but that's hardly important.
