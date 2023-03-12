@@ -58,6 +58,8 @@ F
 
 G
 
+[[Gene Archive]]
+
 H
 
 [[The Hive Mind|Hive Mind]]
@@ -65,6 +67,8 @@ H
 I
 
 J
+
+[[Jupiter Array]]
 
 K
 
@@ -109,6 +113,8 @@ T
 [[Tia-Dawa Facility]]
 
 [[Twilight Nova]]
+
+[[TAM Alliance]]
 
 U
 
