@@ -8,4 +8,4 @@ Following the calming of the controversy surrounding her works, many came to see
 
 In the years following her death, the forums once dedicated to discussing her books became a place where those under the foot of opression could learn to survive and fight back. in response to the question of Bael, the "five questions, six words" forum claimed the response [["When we are more than this"]] or WWMTT. A phrase that became the identifying cry of protests, civil movements and entire worlds under opression for the hundreds of years since, and stands as a symbol of resilience in humanoid space to this day.
 
-Prof. F. Woodleigh. MRes DClinPsy(Dps).
+Prof. F. Woodleigh. MRes DClinPsy Dps (Dead planets society of the natural Hive).
