@@ -30,7 +30,7 @@ C
 
 [[Comet Dwellers]]
 
-[[Council of World Leaders]]
+[[Council of World Leaders|Council of World Leaders (CoWL)]]
 
 [[Cybernetic Sleeper Agents]]
 
@@ -39,6 +39,8 @@ D
 [[The Day of Conquest]]
 
 [[Dead Planets Society]]
+
+[[Depth]]
 
 E
 
@@ -64,6 +66,8 @@ G
 
 H
 
+[[heightened effects of deep space-time layers on time dilation]]
+
 [[The Hive Mind|Hive Mind]]
 
 I
@@ -71,6 +75,8 @@ I
 [[Intra-Global Initiatives]]
 
 J
+
+[[Jump Gate Network]]
 
 [[Jupiter Array]]
 
