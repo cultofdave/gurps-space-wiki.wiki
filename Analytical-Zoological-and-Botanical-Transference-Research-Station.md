@@ -15,3 +15,6 @@ From the journals we can conclude that, while many of the biologists are uncredi
 * Dr. Bellamy Sullivan, the Chief overseeing the transportation of creations to various resistance-requested locations. 
 
 Although it has never been confirmed, we can safely assume these biologists initiated the entire research in the fists place. 
+
+
+-Dr. Ferry Harrison Beaver, Chief Polemologist of the Psicon Datagrid
