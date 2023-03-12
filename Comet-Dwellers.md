@@ -1,5 +1,5 @@
 
-“Baylark Blazing By” an inconspicious line in the song “Crazy Orbits” by The Lamplighters. The song was nominated for and won an EWA (Earworm Award) taking most annoying song ever, beating out the runners up “Cotton Eyed Joe” by the Rednecks and “The Witchdoctor” by David Saville. This one song is somewhat vilified for the wrong reason, I'm sure many of you are cursing me just for mentioning it and now have it stuck going through your head. But its incessant “catchiness” is not it's greatest crime. Crazy Orbits has had a deeply devastating effect on Terran education that needs to be addressed and corrected.
+“Baylark Blazing By” an inconspicuous line in the song “Crazy Orbits” by The Lamplighters. The song was nominated for and won an EWA (Earworm Award) taking most annoying song ever, beating out the runners up “Cotton Eyed Joe” by the Rednecks and “The Witchdoctor” by David Saville. This one song is somewhat vilified for the wrong reason, I'm sure many of you are cursing me just for mentioning it and now have it stuck going through your head. But its incessant “catchiness” is not it's greatest crime. Crazy Orbits has had a deeply devastating effect on Terran education that needs to be addressed and corrected.
 
 Today in schools they teach that Baylarks comet introduced us to our first non hostile extraterrestrials. 
 
