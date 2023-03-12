@@ -6,4 +6,4 @@ The [[Tia-Dawa Facility]] housed at its height over a hundred students. The diff
 
 In their final years as the lead, Dr. DesMarques became commonly referred to as the proffesors among facility students. It came to light that their withdrawal from sight was largely due to undergoing their own [[Snakehead procedure]], it is still debated academically as to whether voluntarily or not. Dr's Angelo Antoinette, Desmond Piederson and Sussanah Marques-Piederson went from the foremost minds in psychology, neural alchemistry, and neuron modification respectively, becoming Dr Antoinette DesMarques, one of the most decorated, influential and vilified personalities of the conflict between the years of 2501 and 2510 when they faced their death at the hands of students loyal to the uprising. A vidcon can still be viewed and bought from the national museum of Dr. Antoinette DesMarques death, as they were crushed viscerally by the hands of the machine they piloted following a viral attack on the machine.
 
-Prof. F. Woodleigh. MRes DClinPsy(Dps).
+Prof. F. Woodleigh. MRes DClinPsy Dps (Dead planets society of the natural Hive).
