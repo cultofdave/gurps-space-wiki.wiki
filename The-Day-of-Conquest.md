@@ -60,4 +60,4 @@ More murmuring and dead silence. nobody seems to want to talk for a few minutes.
 ----------------------------------------------------------------------------------------------
 
 The above represent the statements of broadcaster and personality Tarion Hunter. 
-Following those broadcasts, and the ensuing outrage at his conduct, the taught histories regarding [[The Day of Conquest]] were ammended to include other military actions commenced on the same date by [[the occupation]]. 
+Following those broadcasts, and the ensuing outrage at his conduct, the taught histories regarding [[The Day of Conquest]] were ammended to include other military actions commenced on the same date by [[The Occupation]]. 
