@@ -10,7 +10,7 @@ Tethys was an enemy mining Facility located on Titan. The drones were supposed t
 
 What was truly unknown at the time however was that Arcadia already had 2 projects in effect that made Aquila obsolete. In fact they made Aquila a liability that needed to be removed. 
 
-Arcadia had already installed cybernetic sleeper agents within the Enemy ranks that were gathering incredibly useful data. Some of which pointed to the fact that our so called Stealth Technology was anything but. Aquila's success had been entirely due to the size of their drones, not their simple Stealth plating. The enemy sensors didn't see such small objects as threats allowing Aquila to operate almost with impunity. 
+Arcadia had already installed [[Cybernetic Sleeper Agents]] within the Enemy ranks that were gathering incredibly useful data. Some of which pointed to the fact that our so called Stealth Technology was anything but. Aquila's success had been entirely due to the size of their drones, not their simple Stealth plating. The enemy sensors didn't see such small objects as threats allowing Aquila to operate almost with impunity. 
 
 But Aquila's success had lead to the Human fleet adopting said Stealth plating to our ships of the line. Reliance on that Technology would have been disastrous at our first engagement with the Enemy. 
 
