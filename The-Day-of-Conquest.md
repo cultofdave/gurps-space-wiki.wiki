@@ -34,7 +34,7 @@ He's sounding upset, maybe frustrated? Someone in the background asks to pull th
 
 ----------------------------------------------------------------------------------------------
 
-"before they even landed, there were 1.6 billion members of the Awadaii empire either floating dead in space where the evacuation shuttles were destroyed, or burning in a vacuum as the planet beneath them collapsed into a mining singularity . . . . 
+"before they even landed, there were 1.6 billion members of the Awadaii empire either floating dead in space where the evacuation shuttles were destroyed, or burning in a vacuum as the planet beneath them collapsed into a mining singularity . . .  
 
 That empire comprised a hundred planets, and over eighty billion citizens before it met the occupation. They had outgrown the need to fight and they had been at a peace for a record six years. after almost 1600 years of on and off war among their own colonies. . . .
 
