@@ -29,7 +29,8 @@ starts - 23:05 (skipped the usual intro.)
 
 ----------------------------------------------------------------------------------------------
 
-" Before the first feet landed on our homeworld. . . . ." Someone is talking to him too quiet to catch. reassuring him? 
+" Before the first feet landed on our homeworld. . . . ." 
+* Someone is talking to him too quiet to catch. reassuring him? *
 - 23:11
 
 ----------------------------------------------------------------------------------------------
@@ -47,7 +48,7 @@ Tantilia had found a cure for their wasting disease earlier in the year, its sim
 
 ----------------------------------------------------------------------------------------------
 
-They were so offended that someone might exceed their expectation without help, that they sent their own technology to erase them. They were picked apart like a pathogen in a lab. another 4.1 billion lives gone." 
+"They were so offended that someone might exceed their expectation without help, that they sent their own technology to erase them. They were picked apart like a pathogen in a lab. another 4.1 billion lives gone." 
 
 * More murmuring and dead silence. nobody seems to want to talk for a few minutes. someone is crying in the background away from mic. *
 - 23:19
